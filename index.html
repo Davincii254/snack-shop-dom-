@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snack Shop DOM Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">DOM Learning Project</p>
+      <h1>Snack Shop</h1>
+      <p class="subtitle">A front-end version of your CLI cart app.</p>
+    </div>
+
+    <button id="themeToggleBtn" class="ghost-btn" type="button" aria-label="Switch theme">
+      Toggle Theme
+    </button>
+  </header>
+
+  <main class="layout">
+    <section class="panel menu-panel" aria-labelledby="menuTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Available Snacks</p>
+          <h2 id="menuTitle">Menu</h2>
+        </div>
+        <span id="menuCountBadge" class="badge">0 snacks</span>
+      </div>
+
+      <label class="search-box" for="searchInput">
+        Search snacks
+        <input id="searchInput" type="search" placeholder="Try soda, chips, popcorn..." />
+      </label>
+
+      <div id="menuGrid" class="menu-grid" aria-live="polite"></div>
+    </section>
+
+    <aside class="panel cart-panel" aria-labelledby="cartTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Your Order</p>
+          <h2 id="cartTitle">Cart</h2>
+        </div>
+        <span id="cartCountBadge" class="badge">0 items</span>
+      </div>
+
+      <ul id="cartList" class="cart-list" aria-live="polite"></ul>
+
+      <div id="emptyCartMessage" class="empty-state">
+        Your cart is empty. Add a snack from the menu.
+      </div>
+
+      <div class="cart-summary">
+        <div>
+          <span>Items</span>
+          <strong id="itemCountText">0</strong>
+        </div>
+        <div>
+          <span>Total</span>
+          <strong id="totalText">KES 0</strong>
+        </div>
+        <div>
+          <span>Most expensive</span>
+          <strong id="expensiveText">None</strong>
+        </div>
+      </div>
+
+      <div class="cart-actions">
+        <button id="clearCartBtn" class="danger-btn" type="button">Clear Cart</button>
+        <button id="checkoutBtn" class="primary-btn" type="button">Checkout</button>
+      </div>
+    </aside>
+  </main>
+
+  <section class="panel dom-panel" aria-labelledby="domTitle">
+    <p class="eyebrow">What the DOM is doing</p>
+    <h2 id="domTitle">DOM Activity Log</h2>
+    <ol id="activityLog" class="activity-log"></ol>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
